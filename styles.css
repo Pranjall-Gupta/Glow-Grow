@@ -14,13 +14,14 @@
     }
     .headerr h1{
         text-align: center;
-        font-size: 2rem;
-        margin-bottom: 1rem;
+        font-size: 3rem;
+        margin-top: 1.5rem;
+        margin-bottom: 3rem;
         font-family: 'Dancing Script', cursive;
         font-style: italic;
     }    
     .headerr p{
-        margin: 1rem;
+        margin: 2rem;
         text-align: center;
     }
     .container{
@@ -30,11 +31,14 @@
     } 
     .main_container{
         display: grid;
-        grid-template-columns: repeat(1,1fr);
-        gap: 1.3rem;
+        /* grid-template-columns: repeat(1,1fr); */
+        gap: 1.7rem;
         margin-top: 20px;
+        /* instead of media and fixed gtc let them decide based available screen*/
+        grid-template-columns: repeat(auto-fit,minmax(350px,400px));
+        justify-content: center;
     }
-    @media (min-width:650px){
+    /* @media (min-width:650px){
         .main_container{
         grid-template-columns: repeat(2,1fr);
         }
@@ -48,7 +52,7 @@
         .main_container{
         grid-template-columns: repeat(4,1fr);
         }
-    }
+    } */
 
     .card_container {
     overflow: hidden;
